@@ -4,7 +4,7 @@
 
 下载好对应的Kidsblock资料（包含示例代码等），才能进行后面的实验操作。
 
-[Kidsblock资料](./Kidsblock资料.7z)
+[KidsBlock资料](./KidsBlock资料.7z)
 
 ## 2. Kidsblock开发环境设置 
 
@@ -184,7 +184,7 @@
 
 #### 2.3.2 选择设备
 
-1\. 确保Arduino主控板与计算机连接成功，然后双击 “**KidsBlock**” 图标![Img](./media/kidsblock.png)打开KidsBlock软件。
+1\. 确保Arduino主控板与计算机连接成功，然后双击 “**KidsBlock**” 图标![Img](./media/KidsBlock.png)打开KidsBlock软件。
 
 2\. 单击![Img](./media/Equip.png)，如下图所示：
 
